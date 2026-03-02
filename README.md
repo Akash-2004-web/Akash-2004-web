@@ -1,4 +1,4 @@
-# Hi 👋, I'm Jay Prakash Biswal
+# Hi 👋, I'm Jayaprakash Biswal
 
 🎓 MCA Student  
 💻 Aspiring Software Developer  
